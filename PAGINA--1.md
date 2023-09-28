@@ -3,6 +3,8 @@
 
 # Gerenciamento Eficiente de Estoque em Oficinas Automotivas
 
+![](https://github.com/nicky404/imagens_do_estoque/blob/main/uml_do_projeto.jpeg)
+
 O gerenciamento de estoque é um componente crítico para o sucesso de oficinas automotivas. Manter um estoque organizado e eficiente de peças e componentes automotivos é fundamental para garantir a qualidade dos serviços, a satisfação do cliente e a saúde financeira do negócio. Neste artigo, exploraremos a importância do gerenciamento de estoque em oficinas automotivas e discutiremos como implementar um sistema eficaz para controlar e otimizar esse aspecto fundamental das operações.
 
 # Desafios no Gerenciamento de Estoque em Oficinas Automotivas
