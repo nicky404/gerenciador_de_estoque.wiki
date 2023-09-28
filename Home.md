@@ -1,4 +1,4 @@
-#Bem vindo(a) ao gerenciador_de_estoque wiki!
+# Bem vindo(a) ao gerenciador_de_estoque wiki!
 
 #Gerenciamento Eficiente de Estoque em Oficinas Automotivas
 
