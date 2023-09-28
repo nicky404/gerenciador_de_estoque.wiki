@@ -1,5 +1,6 @@
-**Para ler esta wiki em portugues clique aqui:**
+**Para ler esta wiki em portugues [CLIQUE AQUI](https://github.com/nicky404/gerenciador_de_estoque/wiki/PAGINA--1)
+:**
 
-[PORTUGUES](https://github.com/nicky404/gerenciador_de_estoque/wiki/PAGINA--1)
+
 
 **To read this wiki in english click here:**
