@@ -1,9 +1,9 @@
 # Welcome to the inventory_manager wiki!
 
-Efficient Inventory Management in Automotive Workshops
+# Efficient Inventory Management in Automotive Workshops
 Inventory management is a critical component for the success of automotive workshops. Maintaining an organized and efficient stock of automotive parts and components is essential to ensure the quality of services, customer satisfaction, and the financial health of the business. In this article, we will explore the importance of inventory management in automotive workshops and discuss how to implement an effective system to control and optimize this fundamental aspect of operations.
 
-Challenges in Inventory Management in Automotive Workshops
+# Challenges in Inventory Management in Automotive Workshops
 Automotive workshops face several challenges when dealing with the inventory of parts and components. Some of the main challenges include:
 
 1. Parts Diversity:
@@ -18,7 +18,7 @@ Workshops often rely on multiple suppliers to obtain parts. Each supplier may ha
 4. Limited Space:
 Storage space is often limited in automotive workshops. This requires efficient use of the available space to store parts in an accessible and organized manner.
 
-Advantages of Efficient Inventory Control
+# Advantages of Efficient Inventory Control
 An efficient inventory control system offers several advantages for automotive workshops:
 
 1. Quick Customer Service:
@@ -30,7 +30,7 @@ Efficient inventory control helps avoid excess stock, minimizing storage costs w
 3. Informed Decision-Making:
 An inventory control system provides valuable data for making informed decisions, such as which parts to order and when to restock.
 
-Implementing an Inventory Control System
+# Implementing an Inventory Control System
 To implement an effective inventory control system in an automotive workshop, consider the following steps:
 
 1. Part Cataloging:
