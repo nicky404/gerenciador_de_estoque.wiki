@@ -2,7 +2,8 @@
 Vamos explorar a estrutura do projeto que demonstra como essa solução é implementada:
 
 # :point_right: Classe Produto:
- - Atributos: - id: Um número inteiro que serve como identificação única para cada
+ - Atributos:
+ - id: Um número inteiro que serve como identificação única para cada
 produto no sistema.
  - nome: Uma sequência de caracteres que armazena o nome do produto.
  - preço: Um número decimal que indica o preço do produto.
@@ -22,7 +23,8 @@ produto.
  - setQuantidadeEmEstoque(int quantidade): Define a quantidade em
 estoque do produto.
  # :point_right: Classe Fornecedor:
- - Atributos: - id: Um número inteiro que serve como identificação única para cada
+ - Atributos:
+ - id: Um número inteiro que serve como identificação única para cada
 fornecedor.
  - nome: Uma sequência de caracteres que armazena o nome do
 fornecedor.
