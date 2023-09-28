@@ -1,4 +1,5 @@
 # Bem vindo(a) ao gerenciador_de_estoque wiki!
+![](https://github.com/nicky404/imagens_do_estoque/blob/main/Java-logo.png)
 
 # Gerenciamento Eficiente de Estoque em Oficinas Automotivas
 
