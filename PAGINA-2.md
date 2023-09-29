@@ -45,13 +45,19 @@ fornecedor.
 associado a este item do pedido.
  - quantidade: Um número inteiro que indica a quantidade desse produto
 incluída no pedido.
- - Métodos: - Getters e setters para cada atributo:
+ - Métodos:
+ - Getters e setters para cada atributo:
  - getProduto(): Produto: Retorna o produto associado a este item do
 pedido (uma instância da classe Produto).
  - setProduto(Produto produto): Define o produto associado a este item do
 pedido.
- - getQuantidade(): int: Retorna a quantidade do produto incluída no pedido. - setQuantidade(int quantidade): Define a quantidade do produto incluída
-no pedido.  Classe Pedido: - Atributos: - id: Um número inteiro que identifica de forma única cada pedido. - data: Uma data que registra quando o pedido foi feito.
+ - getQuantidade(): int: Retorna a quantidade do produto incluída no pedido.
+ - setQuantidade(int quantidade): Define a quantidade do produto incluída
+no pedido. 
+ # :point_right: Classe Pedido:
+ - Atributos:
+ - id: Um número inteiro que identifica de forma única cada pedido.
+ - data: Uma data que registra quando o pedido foi feito.
  - itens: Uma lista de instâncias da classe ItemPedido, que representa os
 produtos incluídos neste pedido.
 - Métodos:
@@ -60,7 +66,10 @@ ao pedido, especificando um objeto ItemPedido para adicionar à lista de itens
 do pedido.
  - calcularTotal(): double: Este método calcula o valor total do pedido
 somando os preços de todos os itens no pedido e retorna esse valor como
-um número decimal. # Classe Estoque: - Atributos: - produtos: Uma lista que armazena instâncias da classe Produto, representando os produtos disponíveis no estoque.
+um número decimal.
+ # :point_right: Classe Estoque:
+ - Atributos:
+ - produtos: Uma lista que armazena instâncias da classe Produto, representando os produtos disponíveis no estoque.
  - Métodos: - adicionarProduto(Produto produto): Este método permite adicionar um
 produto à lista de produtos em estoque.
  - removerProduto(Produto produto): Este método permite remover um
