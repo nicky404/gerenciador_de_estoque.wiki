@@ -1,4 +1,4 @@
-.# :mag: Estrutura do Projeto
+# :mag: Estrutura do Projeto
 Vamos explorar a estrutura do projeto que demonstra como essa solução é implementada:
 
 # :point_right: Classe Produto:
